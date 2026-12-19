@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Fox English",
+    "slug": "fox-english",
+    "scheme": "foxenglish",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "icon": "./assets/icon.png",
+    "backgroundColor": "#131F24",
+    "android": {
+      "package": "com.foxenglish.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FF6800"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Fox English membutuhkan akses foto untuk gambar profil."
+        }
+      ],
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Fox English memakai mikrofon hanya untuk latihan berbicara.",
+          "speechRecognitionPermission": "Fox English memakai pengenalan suara untuk menilai ucapanmu.",
+          "androidSpeechServicePackages": [
+            "com.google.android.googlequicksearchbox"
+          ]
+        }
+      ]
+    ]
+  }
+}
